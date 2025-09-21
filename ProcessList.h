@@ -63,6 +63,7 @@ typedef struct ProcessList_ {
    unsigned long long int freeSwap;
 
    int cpuCount;
+    int mountCount; /* number of mount points (fsUsage) */
    int cpuBigLITTLE;
 
 } ProcessList;

@@ -1,0 +1,25 @@
+# build artifacts
+*.o
+*.lo
+*.la
+*.Po
+*.Plo
+.deps/
+.libs/
+htop
+config.h
+config.log
+config.status
+Makefile
+Makefile.in
+aclocal.m4
+autom4te.cache/
+ltmain.sh
+libtool
+stamp-h1
+# local installs
+/usr/local/
+/usr/bin/htop
+# editor / OS
+*~
+.DS_Store

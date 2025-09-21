@@ -58,6 +58,7 @@ typedef enum ProcessFields {
    TIME = 50,
    NLWP = 51,
    TGID = 52,
+   M_MEMLEAK = 119,
 } ProcessField;
 
 typedef struct ProcessPidColumn_ {
@@ -105,6 +106,9 @@ typedef struct Process_ {
 
    long m_size;
    long m_resident;
+   
+   long m_size_prev;
+   long m_memleak;
 
    int exit_signal;
 

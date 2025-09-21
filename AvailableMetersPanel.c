@@ -135,6 +135,8 @@ AvailableMetersPanel* AvailableMetersPanel_new(Settings* settings, Header* heade
    }
    type = &fsUsage_Meter_class;
    fs = pl->mountCount;
+   fs = 0; // no libmount
+
    if (fs > 1) {
       for (i = 1; i <= fs; i++) {
          char buffer[80];
